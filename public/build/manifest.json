@@ -638,7 +638,7 @@
     ]
   },
   "resources/css/app.css": {
-    "file": "assets/app-DvCkxFjT.css",
+    "file": "assets/app-BcSFGzsS.css",
     "name": "app",
     "names": [
       "app.css"
@@ -647,7 +647,7 @@
     "isEntry": true
   },
   "resources/js/app.tsx": {
-    "file": "assets/app-bWeva2IL.js",
+    "file": "assets/app-B8TNQQtJ.js",
     "name": "app",
     "src": "resources/js/app.tsx",
     "isEntry": true,
